@@ -47,11 +47,10 @@ const REGIONAL_SERIES = {
 const ISM_SNAPSHOT = {
   label: 'ISM Manufacturing PMI',
   source: 'Institute for Supply Management',
-  sourceUrl: 'https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/pmi/october/',
+  sourceUrl: 'https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/pmi/november/',
   updateMode: 'Official snapshot — manually verified',
-  verifiedAt: '2026-11-02',
+  verifiedAt: '2026-12-01',
   headline: [
-    { date: '2025-11-01', value: 48.0 },
     { date: '2025-12-01', value: 47.9 },
     { date: '2026-01-01', value: 52.6 },
     { date: '2026-02-01', value: 52.4 },
@@ -63,15 +62,16 @@ const ISM_SNAPSHOT = {
     { date: '2026-08-01', value: 54.6 },
     { date: '2026-09-01', value: 54.5 },
     { date: '2026-10-01', value: 55.5 },
+    { date: '2026-11-01', value: 55.4 },
   ],
   latest: {
-    headline: 55.5,
-    newOrders: 55.5,
-    production: 59.0,
-    employment: 52.4,
-    pricesPaid: 75.2,
-    inventories: 51.4,
-    supplierDeliveries: 59.1,
+    headline: 55.4,
+    newOrders: 56.9,
+    production: 54.8,
+    employment: 54.2,
+    pricesPaid: 70.2,
+    inventories: 51.0,
+    supplierDeliveries: 60.2,
   },
 }
 
